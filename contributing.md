@@ -195,4 +195,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Limbus Company · Updated 2026-12-20 · Shared under the MIT License*
+*Limbus Company · Updated 2026-12-21 · Shared under the MIT License*
